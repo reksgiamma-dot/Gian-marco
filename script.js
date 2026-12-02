@@ -70,6 +70,7 @@
     [2026, 11, 28, "FPV Seven", "Formigine"],
     [2026, 12, 4, "Vibra Club", "Modena"],
     [2026, 12, 18, "Off", "Modena"],
+    [2026, 12, 24, "La Piada del Bomber", "Nonantola"],
     [2026, 12, 24, "Dude", "Soliera"],
     [2026, 12, 26, "Vibra Club", "Modena"],
     [2026, 12, 29, "Cim1", "Sestola"],
