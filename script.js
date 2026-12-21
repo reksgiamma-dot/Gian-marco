@@ -72,10 +72,13 @@
     [2026, 12, 18, "Off", "Modena"],
     [2026, 12, 24, "Dude", "Soliera"],
     [2026, 12, 26, "Vibra Club", "Modena"],
-    [2026, 12, 29, "Cim1", "Sestola"],
-    [2026, 12, 30, "Coming Soon", ""],
-    [2026, 12, 31, "Pala One · Palapanini", "Modena"],
-    [2027, 1, 23, "Vibra Club", "Modena"]
+    [2026, 12, 29, "Cimone Festival · Open Act Kid Yugi & Night Skinny", "Sestola"],
+    [2026, 12, 30, "Hotel FPV", "Fanano"],
+    [2026, 12, 31, "Baita della Ninfa", "Sestola"],
+    [2026, 12, 31, "Piazza Corsini", "Fanano"],
+    [2026, 12, 31, "PalaOne", "Modena"],
+    [2027, 1, 23, "Vibra Club", "Modena"],
+    [2027, 2, 26, "OFF", "Modena"]
   ];
   var MESI = IS_EN ? ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
                    : ["GEN", "FEB", "MAR", "APR", "MAG", "GIU", "LUG", "AGO", "SET", "OTT", "NOV", "DIC"];
